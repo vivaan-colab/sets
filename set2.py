@@ -1,0 +1,12 @@
+setx={"green","blue","orange"}
+sety={"blue","pink","yellow"}
+print(setx)
+print(sety)
+setz=setx.intersection(sety)
+print(setz)
+setc=setx.union(sety)
+print(setc)
+print("difference")
+print(setx.difference(sety))
+print(sety.difference(setx))
+print(setx.symmetric_difference(sety))
